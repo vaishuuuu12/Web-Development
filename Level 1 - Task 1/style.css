@@ -1,0 +1,59 @@
+body {
+    text-align: center;
+}
+
+/* Top Navigation Bar */
+.topnav {
+    padding: 20px;
+    background-color: #FFD1DC; /* Pastel Pink */
+}
+
+.topnav a {
+    color: #5D5C61; /* Soft Gray */
+    padding: 15px 17px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.topnav:hover {
+    background-color: #B5EAD7; /* Pastel Mint */
+}
+
+.topnav a:hover {
+    color: #FFB7B2; /* Light Coral Pink */
+}
+
+/* Header Text */
+.head {
+    color: #FFDAC1; /* Light Peach */
+    font-size: 30px;
+}
+
+.head:hover {
+    color: #FFB347; /* Pastel Orange */
+}
+
+/* Paragraph Text */
+.para {
+    color: #8E8D8A; /* Muted Gray */
+}
+
+/* About Section */
+#about {
+    padding: 20px;
+}
+
+/* Detail Section */
+.detail {
+    font-size: 20px;
+    padding: 50px;
+    background-color: #E2F0CB; /* Soft Lime Green */
+}
+
+/* Button */
+#button {
+    font-size: 20px;
+    color: white;
+    background-color: #A0CED9; /* Pastel Blue */
+}
